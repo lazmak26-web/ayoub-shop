@@ -1,5 +1,14 @@
 SOLANA_RPC_URL=https://api.mainnet-beta.solana.com
-SOLANA_PRIVATE_KEY=
-DATABASE_PATH=crez_trench.db
+HELIUS_API_KEY=
+HELIUS_WS_HOST=fs-beta.helius-rpc.com
+DATABASE_PATH=/data/crez_trench.db
 SCAN_INTERVAL=5
 SLIPPAGE_BPS=100
+
+MASTER_KEY=
+BIND_HOST=0.0.0.0
+
+FEE_WALLET=3Dq78FsQgu5uEFwuUGra6o6Kr9GVKKtw8Yj59EdUzwB5
+FEE_BPS=100
+
+IMPORT_TOKEN=

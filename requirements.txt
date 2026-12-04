@@ -1,10 +1,12 @@
 fastapi
 uvicorn[standard]
 httpx
+websockets
 python-dotenv
 pydantic
-solders
-solana
+solders==0.21.0
+solana==0.39.0
 base58
 bip-utils
 mnemonic
+cryptography
