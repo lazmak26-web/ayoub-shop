@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+pydantic
+solders
+solana
+base58
+bip-utils
+mnemonic

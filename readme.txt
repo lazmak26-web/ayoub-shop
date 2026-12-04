@@ -1,0 +1,5 @@
+SOLANA_RPC_URL=https://api.mainnet-beta.solana.com
+SOLANA_PRIVATE_KEY=
+DATABASE_PATH=crez_trench.db
+SCAN_INTERVAL=5
+SLIPPAGE_BPS=100
