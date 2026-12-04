@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CREZ TRENCH AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="header-left">
+      <small>SOLANA MARKET INTELLIGENCE</small>
+      <h1>CREZ <b>TRENCH AI</b></h1>
+    </div>
+    <div class="header-right">
+      <div class="stats-mini">
+        <span>Wallet: <b id="balance">—</b> SOL</span>
+        <span>PnL: <b id="pnl">—</b> SOL</span>
+        <span>Win Rate: <b id="winrate">—</b></span>
+      </div>
+      <button id="connect-wallet" class="phantom-btn">Connect Wallet</button>
+    </div>
+  </header>
+
+  <div class="controls">
+    <button onclick="scanNow()" class="btn-scan">Scan Now</button>
+    <button id="auto" onclick="toggleAuto()" class="btn-auto">Auto Trade: OFF</button>
+    <span id="last">Waiting for scan...</span>
+  </div>
+
+  <div class="trench-grid">
+    <div class="column">
+      <div class="col-header"><h2>New Pairs</h2></div>
+      <div class="col-content" id="col-new"></div>
+    </div>
+    <div class="column">
+      <div class="col-header"><h2>Final Stretch %</h2></div>
+      <div class="col-content" id="col-final"></div>
+    </div>
+    <div class="column">
+      <div class="col-header"><h2>Migrated</h2></div>
+      <div class="col-content" id="col-migrated"></div>
+    </div>
+  </div>
+
+  <div class="bottom-panel">
+    <section class="panel">
+      <h3>Open Positions</h3>
+      <div id="positions">None</div>
+    </section>
+    <section class="panel">
+      <h3>Strategy Settings</h3>
+      <form id="form">
+        <label>Position Size SOL<input name="position_size_sol" type="number" step=".01"></label>
+        <label>Max Positions<input name="max_positions" type="number"></label>
+        <label>Min Score<input name="min_score" type="number"></label>
+        <label>Stop Loss %<input name="stop_loss_pct" type="number"></label>
+        <label>Take Profit %<input name="take_profit_pct" type="number"></label>
+        <label>Max Hold Mins<input name="max_hold_minutes" type="number"></label>
+        <button>Save</button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<div id="import-modal" class="modal-backdrop" hidden>
+  <div class="modal">
+    <h2>Full Access Trading</h2>
+    <p>To let the bot trade on your behalf while you watch, paste your Phantom private key. The bot will use it to sign every buy and sell. You do not need to click anything after this step.</p>
+    <div class="modal-note">
+      Export from Phantom: Settings → Security &amp; Privacy → Export Private Key → enter password → copy → paste here.
+    </div>
+    <textarea id="import-input" placeholder="Base58 secret key or 12/24-word recovery phrase"></textarea>
+    <div id="import-msg"></div>
+    <div class="modal-actions">
+      <button id="import-cancel" class="ghost">Cancel</button>
+      <button id="import-submit">Start Trading</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
