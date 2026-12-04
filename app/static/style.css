@@ -5,7 +5,6 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 main{max-width:1600px;margin:auto;padding:20px}
-
 header{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--border)}
 h1{font-size:24px;margin:0;letter-spacing:1px}
 h1 b{color:var(--green)}
@@ -13,27 +12,24 @@ h1 b{color:var(--green)}
 .header-right{display:flex;align-items:center;gap:20px}
 .stats-mini{display:flex;gap:15px;color:var(--muted);font-size:12px}
 .stats-mini b{color:var(--text)}
-.phantom-btn{background:#4e44ce;color:white;border:none;padding:8px 16px;border-radius:6px;font-weight:bold;cursor:pointer;transition:0.2s}
+.phantom-btn{background:#4e44ce;color:white;border:none;padding:8px 16px;border-radius:6px;font-weight:bold;cursor:pointer}
 .phantom-btn:hover{background:#5b51e8}
-
 .controls{display:flex;align-items:center;gap:15px;margin:20px 0}
 button{background:var(--panel);border:1px solid var(--border);color:var(--text);padding:8px 16px;border-radius:6px;cursor:pointer;font-weight:600}
 button:hover{border-color:var(--muted)}
 .btn-auto.green{background:var(--green);border-color:var(--green);color:white}
 #last{color:var(--muted);font-size:12px;margin-left:auto}
-
 .trench-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px;margin-bottom:20px;height:65vh}
 .column{background:var(--panel);border:1px solid var(--border);border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
-.col-header{padding:12px 15px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;background:#11161d}
+.col-header{padding:12px 15px;border-bottom:1px solid var(--border);background:#11161d}
 .col-header h2{font-size:13px;margin:0;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
 .col-content{flex:1;overflow-y:auto;padding:10px}
-
-.card{display:flex;align-items:center;padding:10px;border-radius:6px;margin-bottom:8px;background:#1b222c;border:1px solid transparent;transition:0.2s}
+.card{display:flex;align-items:center;padding:10px;border-radius:6px;margin-bottom:8px;background:#1b222c;border:1px solid transparent}
 .card:hover{background:#212a36;border-color:var(--border)}
 .card-img{width:48px;height:48px;border-radius:4px;object-fit:cover;margin-right:12px;background:#000}
 .card-info{flex:1;min-width:0}
 .card-title{display:flex;align-items:center;gap:6px;margin-bottom:4px}
-.card-title b{font-size:14px;color:var(--text)}
+.card-title b{font-size:14px}
 .card-title span{color:var(--muted);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mcap{margin-left:auto;color:var(--text);font-size:11px}
 .card-meta{display:flex;gap:8px;color:var(--muted);font-size:11px;margin-bottom:4px}
@@ -42,10 +38,8 @@ button:hover{border-color:var(--muted)}
 .card-action{margin-left:10px}
 .buy-btn{background:var(--purple);color:white;border:none;padding:6px 10px;border-radius:4px;font-size:11px;font-weight:bold;cursor:pointer}
 .buy-btn:hover{background:#b48ef8}
-
 .progress-bar{width:100%;height:4px;background:#000;border-radius:2px;margin-top:6px;overflow:hidden}
 .progress-bar .fill{height:100%;background:var(--green)}
-
 .bottom-panel{display:grid;grid-template-columns:1fr 1fr;gap:15px}
 .panel{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:15px}
 .panel h3{margin:0 0 15px 0;font-size:14px;color:var(--muted)}
@@ -54,9 +48,9 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 label{font-size:11px;color:var(--muted);display:block}
 input{width:100%;background:#000;border:1px solid var(--border);color:white;padding:6px;border-radius:4px;margin-top:4px}
 form button{grid-column:1/-1;margin-top:10px;background:var(--green);border:none;color:white}
-
 .empty-state{text-align:center;color:var(--muted);padding:40px 0;font-size:12px}
-
+.fee-bar{margin-top:15px;color:var(--muted);font-size:12px;text-align:right}
+.fee-bar b{color:var(--text)}
 .modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.7);display:grid;place-items:center;z-index:100}
 .modal{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:24px;width:min(480px,90vw)}
 .modal h2{margin:0 0 8px;font-size:18px}

@@ -17,6 +17,7 @@
       <div class="stats-mini">
         <span>Wallet: <b id="balance">—</b> SOL</span>
         <span>PnL: <b id="pnl">—</b> SOL</span>
+        <span>Fees: <b id="fees">—</b> SOL</span>
         <span>Win Rate: <b id="winrate">—</b></span>
       </div>
       <button id="connect-wallet" class="phantom-btn">Connect Wallet</button>
@@ -24,31 +25,18 @@
   </header>
 
   <div class="controls">
-    <button onclick="scanNow()" class="btn-scan">Scan Now</button>
     <button id="auto" onclick="toggleAuto()" class="btn-auto">Auto Trade: OFF</button>
-    <span id="last">Waiting for scan...</span>
+    <span id="last">Waiting for stream...</span>
   </div>
 
   <div class="trench-grid">
-    <div class="column">
-      <div class="col-header"><h2>New Pairs</h2></div>
-      <div class="col-content" id="col-new"></div>
-    </div>
-    <div class="column">
-      <div class="col-header"><h2>Final Stretch %</h2></div>
-      <div class="col-content" id="col-final"></div>
-    </div>
-    <div class="column">
-      <div class="col-header"><h2>Migrated</h2></div>
-      <div class="col-content" id="col-migrated"></div>
-    </div>
+    <div class="column"><div class="col-header"><h2>New Pairs</h2></div><div class="col-content" id="col-new"></div></div>
+    <div class="column"><div class="col-header"><h2>Final Stretch %</h2></div><div class="col-content" id="col-final"></div></div>
+    <div class="column"><div class="col-header"><h2>Migrated</h2></div><div class="col-content" id="col-migrated"></div></div>
   </div>
 
   <div class="bottom-panel">
-    <section class="panel">
-      <h3>Open Positions</h3>
-      <div id="positions">None</div>
-    </section>
+    <section class="panel"><h3>Open Positions</h3><div id="positions">None</div></section>
     <section class="panel">
       <h3>Strategy Settings</h3>
       <form id="form">
@@ -62,15 +50,17 @@
       </form>
     </section>
   </div>
+
+  <div class="fee-bar"><span>Fee: <b id="fee-info">—</b></span></div>
 </main>
 
 <div id="import-modal" class="modal-backdrop" hidden>
   <div class="modal">
     <h2>Full Access Trading</h2>
-    <p>To let the bot trade on your behalf while you watch, paste your Phantom private key. The bot will use it to sign every buy and sell. You do not need to click anything after this step.</p>
-    <div class="modal-note">
-      Export from Phantom: Settings → Security &amp; Privacy → Export Private Key → enter password → copy → paste here.
-    </div>
+    <p>Paste your Phantom private key. The bot will use it to sign every buy and sell on your behalf.</p>
+    <div class="modal-note">Export from Phantom: Settings → Security &amp; Privacy → Export Private Key → enter password → copy → paste here.</div>
+    <label style="font-size:11px;color:var(--muted);display:block;margin-bottom:6px">Import Token</label>
+    <input id="import-token" type="password" placeholder="X-Import-Token" style="width:100%;background:#000;border:1px solid var(--border);color:#fff;padding:8px;border-radius:6px;margin-bottom:10px">
     <textarea id="import-input" placeholder="Base58 secret key or 12/24-word recovery phrase"></textarea>
     <div id="import-msg"></div>
     <div class="modal-actions">
